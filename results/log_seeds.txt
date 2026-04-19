@@ -1,0 +1,4 @@
+[seeds] seed = 1
+  final test rel-L2 = 0.0065
+[seeds] seed = 2
+  final test rel-L2 = 0.0071

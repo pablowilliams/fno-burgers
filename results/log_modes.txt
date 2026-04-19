@@ -1,0 +1,8 @@
+[modes] n_modes = 4
+  final test rel-L2 = 0.0197  params = 41,441
+[modes] n_modes = 8
+  final test rel-L2 = 0.0080  params = 74,209
+[modes] n_modes = 16
+  final test rel-L2 = 0.0065  params = 139,745
+[modes] n_modes = 24
+  final test rel-L2 = 0.0072  params = 205,281

@@ -1,0 +1,43 @@
+# Default training configuration.
+# Override any of these via CLI flags in src/training/train.py.
+
+data:
+  nu: 0.01
+  n_x: 128
+  t_final: 1.0
+  n_steps: 2000
+  grf:
+    tau: 7.0
+    alpha: 2.5
+  n_train: 900
+  n_test: 200
+
+model:
+  fno:
+    n_modes: 16
+    width: 32
+    n_layers: 4
+  cnn:
+    width: 48
+    n_blocks: 4
+    kernel: 5
+  mlp:
+    hidden: 256
+    n_layers: 3
+
+training:
+  optimizer: adamw
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  batch_size: 32
+  epochs: 80
+  scheduler: cosine
+  loss: relative_l2
+
+evaluation:
+  super_res_n_x: 256
+  extrap_nus: [0.005, 0.02, 0.05]
+
+ablation:
+  modes: [4, 8, 16, 24]
+  seeds: [0, 1, 2]
